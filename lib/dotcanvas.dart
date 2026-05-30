@@ -1,5 +1,5 @@
-/// A Calculator.
-class Calculator {
-  /// Returns [value] plus 1.
-  int addOne(int value) => value + 1;
-}
+export 'dart:ui' show PointMode, Path;
+
+export 'src/dot_canvas.dart';
+export 'src/dot_painter.dart';
+export 'src/dot_style.dart';
